@@ -55,57 +55,27 @@ configuration.
 demands.
 
 Snap Shot:
-
- 
-
 Snapshot 1: Create VPC
- 
 Snapshot 2: Configuring Subnets
- 
-
 Snapshot 3: Configure Subnets
- 
-
 Snapshot 4: Setting Internet gateway
-
- 
 Snapshot 5: Setting Internet gateway
-
-
-
- 
-
 Snapshot 6: Setting Internet gateway
-
- 
 Snapshot 7: Creating route table
 
- 
+<img width="1846" height="937" alt="Screenshot 2026-10-30 140359" src="https://github.com/user-attachments/assets/8fb85194-4159-41da-96c6-4aee9a53d7ce" />
 
-Snapshot 8: Configuring route table
+<img width="1850" height="882" alt="Screenshot 2026-10-30 135935" src="https://github.com/user-attachments/assets/35f1a8cf-0f4c-46e0-a230-92fa413bfc01" />
 
+<img width="1850" height="878" alt="Screenshot 2026-10-30 135123" src="https://github.com/user-attachments/assets/ded7725e-0e79-4930-8a29-931f1ae122e4" />
 
- 
-Snapshot 9: Editing routes
+<img width="1847" height="933" alt="Screenshot 2026-10-30 134858" src="https://github.com/user-attachments/assets/97ff118f-0c61-4ff8-b058-94575e78f02a" />
 
- 
-Snapshot 10: Creating route table
+<img width="1546" height="551" alt="Screenshot 2026-10-30 134406" src="https://github.com/user-attachments/assets/28d9c62b-2821-4485-b0bd-6cfc2c2264e4" />
 
+<img width="1847" height="872" alt="Screenshot 2026-10-30 134352" src="https://github.com/user-attachments/assets/d3308ccb-894c-4c5b-85f9-180dbc361c5a" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="1861" height="932" alt="Screenshot 2026-10-30 141530" src="https://github.com/user-attachments/assets/bf3b2669-987b-4bb0-b2ae-45f24703c2ba" />
 
 
 
